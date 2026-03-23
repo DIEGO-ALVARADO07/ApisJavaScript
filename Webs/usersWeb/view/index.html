@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Lista Usuarios</h1> 
+        <button class="btn btn-success" onclick="getAllUsers()">Traer Los Usuarios</button>
+        <div class="espace"></div>
+        <button class="crear btn btn-success" onclick="overlay()">Crear Usuario</button>
+    
+
+        <label for="" class="osde">Id</label>
+        <input id="idFilter" type="text" class="form-control" onchange="getFindByIdProduct()">
+        <div class="espace"></div>
+        <button class="btn btn-success" onclick="getFindByIdUser()">Consultar</button>
+        <!-- <p id="Result"></p> -->
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Nombre</th>
+                    <th>Edad</th>
+                    <th>Email</th>
+                    <th>Género</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody id="container">
+            </tbody>
+        </table>
+    </div>
+
+    <div id="modelCreate">
+        <h3>Crear Usuario</h3>
+        <label>Nombre:</label>
+        <input id="nameUser" type="text" class="form-control">
+        <label for="">Edad: </label>
+        <input id="ageUser" type="number" class="form-control">
+        <label for="">Email: </label>
+        <input id="emailUser" type="email" class="form-control">
+        <label for="">Género: </label>
+        <input id="genderUser" type="text" class="form-control" >
+        <div class="mt-3">
+            <button class="btn btn-primary" onclick="createUsers()">Guardar</button>
+        </div>
+    </div>
+
+    <div id="modelDelete">
+        <h3>Eliminar Usuario</h3>
+        <label for="">Deseas eliminar este registro?</label>        
+        <div class="mt-3">
+            <button class="btn btn-primary" onclick="confirmDelete()">Eliminar</button>
+        </div>
+    </div>
+
+    <div id="modelUpdate">
+        <h3>Editar Usuario</h3>
+        <label>Nombre:</label>
+        <input id="updateName" type="text" class="form-control">
+        <label for="">Edad: </label>
+        <input id="updateAge" type="number" class="form-control">
+        <label for="">Email: </label>
+        <input id="updateEmail" type="email" class="form-control">
+        <label for="">Género: </label>
+        <input id="updateGender" type="text" class="form-control">
+        <div class="mt-3">
+            <button class="btn btn-primary" onclick="confirmUpdate()">Guardar</button>
+        </div>
+    </div>
+
+    <script src="../js/users.js"></script>
+</body>
+</html>
