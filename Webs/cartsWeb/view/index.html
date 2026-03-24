@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1> Carritos</h1>
+
+    <!-- BOTONES -->
+    <div class="acciones">
+        <button onclick="getCarts()">Listar Carritos</button>
+        <button onclick="openCreateCart()">Crear Carrito</button>
+    </div>
+
+    <!-- BUSCAR -->
+    <div class="buscar">
+        <input type="number" id="cartId" placeholder="ID carrito">
+        <button onclick="getCartById()">Buscar</button>
+    </div>
+
+    <!-- RESULTADO -->
+    <div id="resultado"></div>
+</div>
+
+<!-- OVERLAY -->
+<div id="overlay" onclick="cerrarModal()"></div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <h2>Carrito</h2>
+
+    <input type="hidden" id="cartEditId">
+
+    <h3>Productos</h3>
+    <div id="productosForm"></div>
+
+    <button onclick="agregarProductoForm()">Agregar Producto</button>
+
+    <br><br>
+    <button class="btn-guardar" onclick="guardarCart()">Guardar</button>
+    <button class="btn-cancelar" onclick="cerrarModal()">Cancelar</button>
+</div>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

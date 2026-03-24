@@ -30168,54 +30168,29 @@
   ],
   "carts": [
     {
-      "id": "1",
       "products": [
         {
-          "id": 168,
           "title": "Charger SXT RWD",
           "price": 32999.99,
-          "quantity": 3,
-          "total": 98999.97,
-          "discountPercentage": 13.39,
-          "discountedTotal": 85743.87,
-          "thumbnail": "https://cdn.dummyjson.com/products/images/vehicle/Charger%20SXT%20RWD/thumbnail.png"
+          "quantity": 3
         },
         {
-          "id": 78,
-          "title": "Apple MacBook Pro 14 Inch Space Grey",
-          "price": 1999.99,
-          "quantity": 2,
-          "total": 3999.98,
-          "discountPercentage": 18.52,
-          "discountedTotal": 3259.18,
-          "thumbnail": "https://cdn.dummyjson.com/products/images/laptops/Apple%20MacBook%20Pro%2014%20Inch%20Space%20Grey/thumbnail.png"
-        },
-        {
-          "id": 183,
           "title": "Green Oval Earring",
           "price": 24.99,
-          "quantity": 5,
-          "total": 124.94999999999999,
-          "discountPercentage": 6.28,
-          "discountedTotal": 117.1,
-          "thumbnail": "https://cdn.dummyjson.com/products/images/womens-jewellery/Green%20Oval%20Earring/thumbnail.png"
+          "quantity": 5
         },
         {
-          "id": 100,
           "title": "Apple Airpods",
           "price": 129.99,
-          "quantity": 5,
-          "total": 649.95,
-          "discountPercentage": 12.84,
-          "discountedTotal": 566.5,
-          "thumbnail": "https://cdn.dummyjson.com/products/images/mobile-accessories/Apple%20Airpods/thumbnail.png"
+          "quantity": 5
         }
       ],
-      "total": 103774.85,
-      "discountedTotal": 89686.65,
-      "userId": 33,
-      "totalProducts": 4,
-      "totalQuantity": 15
+      "total": 99774.87,
+      "discountedTotal": 99774.87,
+      "userId": 1,
+      "totalProducts": 3,
+      "totalQuantity": 13,
+      "id": "1"
     },
     {
       "id": "2",
@@ -32646,6 +32621,42 @@
       "userId": 52,
       "totalProducts": 2,
       "totalQuantity": 2
+    },
+    {
+      "id": "e6f4",
+      "products": [],
+      "total": 0,
+      "discountedTotal": 0,
+      "userId": 85,
+      "totalProducts": 0,
+      "totalQuantity": 0
+    },
+    {
+      "id": "cc29",
+      "products": [],
+      "total": 0,
+      "discountedTotal": 0,
+      "userId": 41,
+      "totalProducts": 0,
+      "totalQuantity": 0
+    },
+    {
+      "id": "443b",
+      "products": [],
+      "total": 0,
+      "discountedTotal": 0,
+      "userId": 95,
+      "totalProducts": 0,
+      "totalQuantity": 0
+    },
+    {
+      "id": "100c",
+      "products": [],
+      "total": 0,
+      "discountedTotal": 0,
+      "userId": 99,
+      "totalProducts": 0,
+      "totalQuantity": 0
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
